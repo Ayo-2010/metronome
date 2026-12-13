@@ -2,6 +2,14 @@
 
 A precise Web Audio metronome with tap tempo, time signatures and a warm amber console look.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Tempo from 40 to 240 BPM with slider, minus and plus controls
